@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — RedShield SOS</title>
+<style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; background: #f5f5f5; color: #333; line-height: 1.7; }
+    h1 { color: #D32F2F; border-bottom: 3px solid #D32F2F; padding-bottom: 10px; }
+    h2 { color: #B71C1C; margin-top: 30px; }
+    h3 { color: #C62828; }
+    .updated { color: #666; font-size: 14px; }
+    .highlight { background: #FFEBEE; padding: 15px; border-left: 4px solid #D32F2F; margin: 15px 0; border-radius: 4px; }
+    .green { background: #E8F5E9; padding: 15px; border-left: 4px solid #4CAF50; margin: 15px 0; border-radius: 4px; }
+    ul { padding-left: 20px; }
+    li { margin: 8px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+    th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+    th { background: #D32F2F; color: white; }
+    footer { margin-top: 40px; padding: 20px 0; border-top: 1px solid #ddd; font-size: 13px; color: #999; }
+</style>
+</head>
+<body>
+
+<h1>🛡️ Privacy Policy — RedShield SOS</h1>
+<p class="updated"><strong>Last Updated:</strong> March 2026 &nbsp;|&nbsp; <strong>Version:</strong> 4.1 (v58+) &nbsp;|&nbsp; <strong>Developer:</strong> Azhagiri (Mugavari)</p>
+<p class="updated"><strong>Package:</strong> site.mugavari.redshieldsos &nbsp;|&nbsp; <strong>Contact:</strong> azhagiri.praba@gmail.com</p>
+
+<div class="green">
+<strong>✅ PRIVACY FIRST:</strong> RedShield SOS does NOT collect, store, or transmit any personal data to any server. All your data stays on YOUR device only.
+</div>
+
+<h2>1. Information We Do NOT Collect</h2>
+<p>RedShield SOS is designed with privacy as a core principle. We do NOT:</p>
+<ul>
+    <li>Collect, store, or process personal data on any server</li>
+    <li>Use analytics, tracking SDKs, or advertising frameworks</li>
+    <li>Require user accounts, sign-ups, or login credentials</li>
+    <li>Sell, share, or transmit user data to any third parties</li>
+    <li>Track user behavior, usage patterns, or browsing activity</li>
+    <li>Store biometric data, health data, or sensitive personal information on remote servers</li>
+</ul>
+
+<h2>2. Data Stored Locally on Your Device</h2>
+<p>The following information is stored <strong>only on your device</strong> using Android SharedPreferences and local storage:</p>
+<table>
+    <tr><th>Data Type</th><th>Purpose</th><th>Storage</th></tr>
+    <tr><td>ICE Emergency Contacts</td><td>Send SOS SMS alerts to your chosen contacts</td><td>Device only</td></tr>
+    <tr><td>Medical Profile (Name, Blood Type, Allergies)</td><td>Include in SOS messages for first responders</td><td>Device only</td></tr>
+    <tr><td>Master PIN (4-digit)</td><td>Lock/unlock monitoring settings</td><td>Device only (hashed)</td></tr>
+    <tr><td>SOS Settings (Auto, Shake, Wellness)</td><td>Configure monitoring thresholds and triggers</td><td>Device only</td></tr>
+    <tr><td>Language Preference</td><td>Display app in your chosen language (14 languages supported)</td><td>Device only</td></tr>
+    <tr><td>Step Count &amp; Health Readings</td><td>Fitness &amp; Wellness monitoring features</td><td>Device only</td></tr>
+    <tr><td>Premium/Trial Status</td><td>Track free trial period and premium purchase status</td><td>Device only</td></tr>
+    <tr><td>GPS Cache</td><td>Cache last known location for faster SOS delivery when GPS is unavailable</td><td>Device only</td></tr>
+</table>
+
+<h2>3. Permissions Used</h2>
+<table>
+    <tr><th>Permission</th><th>Purpose</th><th>When Used</th></tr>
+    <tr><td>SEND_SMS</td><td>Send SOS alert messages to ICE contacts</td><td>Only when user triggers SOS or automated SOS fires</td></tr>
+    <tr><td>ACCESS_FINE_LOCATION</td><td>Include GPS coordinates in SOS messages</td><td>Only during active SOS events</td></tr>
+    <tr><td>ACCESS_COARSE_LOCATION</td><td>Approximate location when GPS unavailable</td><td>Only during active SOS events</td></tr>
+    <tr><td>ACCESS_BACKGROUND_LOCATION</td><td>Background SOS monitoring (Shake, Auto, Wellness)</td><td>Only when monitoring is enabled by user</td></tr>
+    <tr><td>CAMERA (Flashlight)</td><td>Torch/flashlight emergency feature</td><td>Only when user activates torch</td></tr>
+    <tr><td>CALL_PHONE</td><td>Direct emergency call feature</td><td>Only when user initiates emergency call</td></tr>
+    <tr><td>BODY_SENSORS</td><td>Heart rate monitoring via Wear OS</td><td>Only when Fitness &amp; Wellness is enabled</td></tr>
+    <tr><td>ACTIVITY_RECOGNITION</td><td>Step counting and fall detection</td><td>Only when Fitness &amp; Wellness is enabled</td></tr>
+    <tr><td>FOREGROUND_SERVICE</td><td>Background monitoring services (Shake, Auto, Wellness SOS)</td><td>Only when user enables monitoring</td></tr>
+    <tr><td>RECEIVE_BOOT_COMPLETED</td><td>Restart monitoring services after device reboot</td><td>Automatic if monitoring was active</td></tr>
+    <tr><td>POST_NOTIFICATIONS</td><td>Show monitoring status and SOS alerts</td><td>When monitoring is active</td></tr>
+</table>
+
+<h2>4. GPS Location Data</h2>
+<div class="highlight">
+GPS location is used <strong>exclusively</strong> to include your coordinates in SOS alert messages sent to your emergency contacts. Location data is:
+<ul>
+    <li>Processed entirely on-device</li>
+    <li>Included only in SMS messages sent to YOUR chosen contacts</li>
+    <li>Cached locally for faster SOS delivery when GPS hardware is unavailable</li>
+    <li>NEVER transmitted to any server, cloud service, or third party</li>
+    <li>NEVER tracked, logged, or stored remotely</li>
+</ul>
+</div>
+
+<h2>5. SMS Messages</h2>
+<p>SOS SMS messages are sent directly from your device to your emergency contacts using your carrier's SMS service. The developer has no access to, control over, or record of these messages. Standard SMS charges from your mobile carrier may apply.</p>
+
+<h2>6. In-App Purchase (Premium Edition)</h2>
+<p>RedShield SOS offers an optional one-time Premium Edition purchase through Google Play Billing. Purchase transactions are handled entirely by Google Play. The developer does not collect or store payment information.</p>
+
+<h2>7. Fitness &amp; Wellness Module</h2>
+<p>The Fitness &amp; Wellness module processes health-related data (heart rate, step count, fall detection, hydration tracking, breathing exercises) entirely on-device. This data is:</p>
+<ul>
+    <li>Never transmitted to any server or third party</li>
+    <li>Stored only in device memory during the monitoring session</li>
+    <li>Used solely to trigger SOS alerts based on user-configured thresholds</li>
+    <li>Deletable at any time via the Reset feature</li>
+</ul>
+
+<h2>8. Third-Party Services</h2>
+<p>RedShield SOS uses the following third-party services:</p>
+<ul>
+    <li><strong>Google Play Services (Location)</strong> — For GPS location accuracy. Subject to <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li><strong>Google ML Kit (Translation)</strong> — For on-device text translation. All processing occurs on-device. No data is sent to Google servers</li>
+    <li><strong>Google Play Billing</strong> — For Premium Edition in-app purchase processing only</li>
+</ul>
+<p>No advertising SDKs, analytics frameworks, or tracking services are included in the app.</p>
+
+<h2>9. Children's Privacy</h2>
+<p>RedShield SOS does not knowingly collect personal information from children under 13. The app is designed as an emergency safety tool suitable for all ages. No age-gated content or account creation is required.</p>
+
+<h2>10. Data Deletion</h2>
+<p>You can delete ALL locally stored data at any time using the <strong>Reset</strong> module within the app. This permanently removes all ICE contacts, medical profile, settings, PIN, health data, and preferences from your device. Since no data is stored on any server, no server-side deletion is necessary.</p>
+
+<h2>11. Data Security</h2>
+<p>All data is stored locally on your device using Android's standard SharedPreferences mechanism, which is sandboxed to the app. Master PIN is stored in hashed form. No unencrypted sensitive data is written to external storage or shared with other apps.</p>
+
+<h2>12. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. Any changes will be reflected in the "Last Updated" date at the top of this page. Continued use of the app constitutes acceptance of the updated policy.</p>
+
+<h2>13. Contact</h2>
+<p>If you have questions or concerns about this Privacy Policy, please contact:</p>
+<p><strong>Developer:</strong> Azhagiri<br>
+<strong>Email:</strong> <a href="mailto:azhagiri.praba@gmail.com">azhagiri.praba@gmail.com</a><br>
+<strong>Website:</strong> <a href="https://mugavari.site">mugavari.site</a></p>
+
+<footer>
+    <p>© 2025–2026 Mugavari / Azhagiri. RedShield SOS. All rights reserved.<br>
+    This privacy policy applies to RedShield SOS (site.mugavari.redshieldsos) distributed via Google Play Store.</p>
+</footer>
+
+</body>
+</html>
